@@ -1,16 +1,28 @@
-## Hi there 👋
+<a href="https://iurijw.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.gif">
+    <img alt="iurijw.com" src="assets/header-light.gif" width="100%">
+  </picture>
+</a>
 
-<!--
-**iurijw/iurijw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/marquee-dark.gif">
+  <img alt="25 anos · Formado em Ciências Contábeis · Entusiasta de Tecnologia · Experiência em cargos de administração" src="assets/marquee-light.gif" width="100%">
+</picture>
 
-Here are some ideas to get you started:
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projetos-dark.gif">
+  <img alt="Agora — Projetos em andamento" src="assets/projetos-light.gif" width="100%">
+</picture>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/formacao-dark.gif">
+  <img alt="Formação — Unioeste, Bacharelado em Ciências Contábeis" src="assets/formacao-light.gif" width="100%">
+</picture>
+
+<a href="https://iurijw.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.gif">
+    <img alt="iurijw.com" src="assets/footer-light.gif" width="100%">
+  </picture>
+</a>
